@@ -1,66 +1,64 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:0f172a,100:38bdf8&height=260&section=header&text=Shalab%20Shrivastava&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Full-Stack%20Builder&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:7dd3fc&height=220&section=header&text=Shalab%20Shrivastava%20here&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Python%20Developer%20%7C%20%20%7C%20CSE%20Student&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://github.com/aiverseofshalab">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&multiline=false&width=760&lines=Software+Engineer+%7C+AI+%2F+ML+Enthusiast;Building+AI-driven+full-stack+systems;Shipping+clean%2C+scalable%2C+production-ready+code;Open+to+Full-Time+Roles+%26+Internships" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&multiline=true&width=600&height=80&lines=Software+Engineer+%7C+AI+%2F+ML+Enthusiast" alt="Typing SVG" 
+    />
+
+
+  
 </a>
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/Open%20to%20Work-0f172a?style=for-the-badge&logo=handshake&logoColor=7dd3fc&labelColor=0f172a&color=7dd3fc" alt="Open to Work"/>
-<img src="https://img.shields.io/badge/B.Tech%20CSE%20(IoT)-GGITS%20Jabalpur-0f172a?style=for-the-badge&logo=googlescholar&logoColor=7dd3fc&color=7dd3fc" alt="Education"/>
-<img src="https://img.shields.io/badge/Based%20in-Jabalpur%2C%20India-0f172a?style=for-the-badge&logo=googlemaps&logoColor=7dd3fc&color=7dd3fc" alt="Location"/>
+<img src="https://img.shields.io/badge/Open%20to%20Work-7dd3fc?style=for-the-badge&logo=handshake&logoColor=0f172a&labelColor=0f172a" alt="Open to Work"/>
 
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=aiverseofshalab&label=Profile%20Views&color=7dd3fc&style=for-the-badge" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/aiverseofshalab?label=Followers&style=for-the-badge&color=7dd3fc&labelColor=0f172a" alt="Followers"/>
-<img src="https://img.shields.io/github/stars/aiverseofshalab?label=Stars&style=for-the-badge&color=7dd3fc&labelColor=0f172a" alt="Stars"/>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/aiverseofshalab/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=7dd3fc&color=7dd3fc" alt="LinkedIn"/></a>
-<a href="https://x.com/aiverseofshalab"><img src="https://img.shields.io/badge/X-Follow-0f172a?style=for-the-badge&logo=x&logoColor=7dd3fc&color=7dd3fc" alt="X"/></a>
-<a href="mailto:aiverseofshalab@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-0f172a?style=for-the-badge&logo=gmail&logoColor=7dd3fc&color=7dd3fc" alt="Email"/></a>
+<img src="https://img.shields.io/github/followers/aiverseofshalab?label=Followers&style=for-the-badge&color=7dd3fc" alt="Followers"/>
 
 </div>
 
 <br/>
 
----
-
-## 👨‍💻 About Me
-
-I'm a **Software Engineer** and Computer Science student who enjoys turning complex problems into reliable, well-designed products. My work sits at the intersection of **full-stack development** and **applied AI** — from real-time conversational voice agents to offline-first emergency platforms.
-
-- 🎓 Pursuing **B.Tech in CSE (IoT)** at **GGITS, Jabalpur**
-- 🤖 Building with **LLMs, AI agents and prompt engineering** across OpenAI, Anthropic, Groq and Gemini APIs
-- 🏆 **1× Hackathon Winner** · **2× Runner-up**
-- 🌱 Currently deepening my knowledge of system design, operating systems and scalable backend architecture
-- 🤝 Open to **full-time roles, internships, collaborations and open source**
-
-<br/>
-
-## 🧬 Developer Profile
+## 🧠 Who I Am
 
 ```typescript
-const shalab: SoftwareEngineer = {
+const shalab = {
   name: "Shalab Shrivastava",
-  role: "Software Engineer",
-  focus: ["AI-Driven Full-Stack Systems", "LLM Applications", "Automation"],
   education: {
     degree: "B.Tech CSE (IoT)",
     college: "GGITS, Jabalpur",
   },
-  languages: ["Python", "JavaScript", "C++"],
-  frontend: ["React", "Next.js", "HTML", "CSS", "Tailwind CSS"],
-  backend: ["Node.js", "Express.js", "Flask", "Django", "FastAPI"],
-  data: ["MySQL", "Supabase (PostgreSQL)"],
-  ai: ["OpenAI API", "Anthropic Claude API", "Groq", "Gemini", "TensorFlow", "PyTorch", "scikit-learn"],
-  cloud: ["Vercel", "Render", "Railway", "Netlify"],
-  devOps: ["Git", "GitHub", "Bash"],
-  achievements: { hackathonWins: 1, hackathonRunnerUps: 2 },
+  title: "Python Developer | AI Enthusiast | CSE Student",
+  stack: {
+    languages: ["Python", "JavaScript", "C++"],
+    frontend: ["HTML", "CSS", "JavaScript", "Tailwind CSS"],
+    backend: ["Flask", "Django", "FastAPI"],
+    database: ["MySQL"],
+    cloud: ["Vercel", "Render", "Netlify"],
+    llmApis: ["OpenAI API", "Groq API", "Anthropic (Claude API)", "Gemini API"],
+    mlLibs: ["TensorFlow", "PyTorch", "scikit-learn", "Generative AI", "LLMs", "AI Agents", "Prompt Engineering"],
+    devOps: ["Git", "GitHub", "Bash"],
+    tools: ["Git", "GitHub", "VS Code"],
+  },
+  launchedProjects: [
+    "AI-Powered IR Survey Agent — Full-Stack Automation Project",
+    "Smart Disaster Management & Emergency Response System (SIH Internal Round)",
+  ],
+  certifications: [
+    "Data Analytics Essentials — Cisco Networking Academy",
+    "Introduction to Modern AI — Cisco Networking Academy",
+    "Introducing Generative AI with AWS — Udacity",
+    "AWS Educate Machine Learning Foundations — AWS",
+    "Introduction to Git and GitHub — Microsoft",
+  ],
+  hackathonAchievements: [
+    "🏆 Hackathon Winner ×1",
+    "🥈 Hackathon Runner-up ×2",
+  ],
   status: "Building AI-driven full-stack systems 🚀",
   openTo: ["Full-Time Roles", "Internships", "Collaborations", "Open Source"],
 } as const;
@@ -70,120 +68,82 @@ const shalab: SoftwareEngineer = {
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
 ### 🤖 AI-Powered IR Survey Agent
-`Mar 2026 – Apr 2026` · **Full-Stack Automation**
+**Mar 2026 – Apr 2026** · Full-Stack Automation Project
 
-An end-to-end pipeline for **outbound AI survey calls** — data ingestion, real-time conversational AI, and structured response storage, fully automated.
+Built an end-to-end automated pipeline for outbound survey calls — from data input, through an AI-driven call, to response storage — with a real-time conversational AI flow.
 
-**Highlights**
-- Real-time conversational voice flow over Twilio
-- Persistent response storage on Supabase (PostgreSQL)
-- CORS-hardened frontend ↔ backend communication
-- Split deployment on Vercel and Render / Railway
-
-![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=7dd3fc)
-![React](https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=7dd3fc)
-![Node.js](https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=nodedotjs&logoColor=7dd3fc)
-![Express](https://img.shields.io/badge/Express-0f172a?style=flat-square&logo=express&logoColor=7dd3fc)
-![Supabase](https://img.shields.io/badge/Supabase-0f172a?style=flat-square&logo=supabase&logoColor=7dd3fc)
-![Twilio](https://img.shields.io/badge/Twilio-0f172a?style=flat-square&logo=twilio&logoColor=7dd3fc)
-
-🔗 [**View Code →**](https://github.com/aiverseofshalab/Call-Agent)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌍 Smart Disaster Management & Emergency Response
-`SIH Internal Round` · **In Progress**
-
-A real-time platform delivering **early alerts for earthquakes, tsunamis and other hazards**, built to keep working when connectivity doesn't.
-
-**Highlights**
-- Live weather and risk monitoring
-- Offline-capable SOS system (PWA)
-- Nearest hospital locator
-- Blood donation and food assistance services
-- Quick access to IRCTC, RedBus and Ola
-
-![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=flat-square&logo=html5&logoColor=7dd3fc)
-![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=flat-square&logo=css3&logoColor=7dd3fc)
-![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=7dd3fc)
-![PWA](https://img.shields.io/badge/PWA-0f172a?style=flat-square&logo=pwa&logoColor=7dd3fc)
-![REST](https://img.shields.io/badge/REST%20APIs-0f172a?style=flat-square&logo=postman&logoColor=7dd3fc)
-
-🔒 Repository private (SIH Internal Round)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
+<div align="left">
 <a href="https://github.com/aiverseofshalab/Call-Agent">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=aiverseofshalab&repo=Call-Agent&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117" alt="Call-Agent"/>
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=aiverseofshalab&repo=Call-Agent&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=c9d1d9&bg_color=0d1117" alt="AI-Powered IR Survey Agent"/>
 </a>
 </div>
+
+| Layer | Technology |
+|---|---|
+| Frontend | Next.js, React |
+| Backend | Node.js, Express.js |
+| Database | Supabase (PostgreSQL) |
+| Voice Integration | Twilio |
+| Frontend Hosting | Vercel |
+| Backend Hosting | Render / Railway |
+| API Security | CORS-configured secure communication |
+
+🔗 **Code:** [github.com/aiverseofshalab/Call-Agent](https://github.com/aiverseofshalab/Call-Agent)
+
+---
+
+### 🌍 Smart Disaster Management & Emergency Response System
+**SIH Internal Round — In Progress**
+
+A real-time disaster management system providing early alerts for earthquakes, tsunamis, and other natural hazards, with live weather/risk monitoring, an offline-capable SOS system, nearest hospital locator, blood donation & food assistance services, and quick-access emergency transport integration (IRCTC, RedBus, Ola).
+
+| Layer | Technology |
+|---|---|
+| Core | HTML, CSS, JavaScript |
+| APIs | Basic REST APIs |
+| Offline Support | PWA (Progressive Web App) |
+| Location | Location Services |
+
+🔗 **Code:** Repository private / in progress (SIH Internal Round)
 
 <br/>
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+**Languages**
+<br/>
+<img src="https://skillicons.dev/icons?i=py,js,cpp" />
 
-| | |
-|:--|:--|
-| **Languages** | <img src="https://skillicons.dev/icons?i=py,js,cpp" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,flask,django,fastapi" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,supabase,postgres" /> |
-| **AI / ML** | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" /> |
-| **Cloud & Hosting** | <img src="https://skillicons.dev/icons?i=vercel,netlify" /> ![Render](https://img.shields.io/badge/Render-0f172a?style=flat-square&logo=render&logoColor=7dd3fc) ![Railway](https://img.shields.io/badge/Railway-0f172a?style=flat-square&logo=railway&logoColor=7dd3fc) |
-| **Dev Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,bash" /> |
+**Frontend**
+<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind" />
+
+**Backend**
+<br/>
+<img src="https://skillicons.dev/icons?i=flask,django,fastapi" />
+
+**Cloud**
+<br/>
+<img src="https://skillicons.dev/icons?i=vercel" />
+<img src="https://img.shields.io/badge/Render-7dd3fc?style=for-the-badge&logo=render&logoColor=0f172a" height="48"/>
+<img src="https://img.shields.io/badge/Netlify-7dd3fc?style=for-the-badge&logo=netlify&logoColor=0f172a" height="48"/>
+
+**AI / ML & Database**
+<br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,mysql" />
+<img src="https://img.shields.io/badge/OpenAI-7dd3fc?style=for-the-badge&logo=openai&logoColor=0f172a" height="48"/>
+<img src="https://img.shields.io/badge/Groq-7dd3fc?style=for-the-badge&logo=groq&logoColor=0f172a" height="48"/>
+<img src="https://img.shields.io/badge/Claude%20API-7dd3fc?style=for-the-badge&logo=anthropic&logoColor=0f172a" height="48"/>
+<img src="https://img.shields.io/badge/Gemini-7dd3fc?style=for-the-badge&logo=googlegemini&logoColor=0f172a" height="48"/>
+
+**Dev Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,bash" />
 
 <br/>
 
-**LLM APIs**
-
-<img src="https://img.shields.io/badge/OpenAI-0f172a?style=for-the-badge&logo=openai&logoColor=7dd3fc" height="32"/>
-<img src="https://img.shields.io/badge/Claude%20API-0f172a?style=for-the-badge&logo=anthropic&logoColor=7dd3fc" height="32"/>
-<img src="https://img.shields.io/badge/Groq-0f172a?style=for-the-badge&logo=groq&logoColor=7dd3fc" height="32"/>
-<img src="https://img.shields.io/badge/Gemini-0f172a?style=for-the-badge&logo=googlegemini&logoColor=7dd3fc" height="32"/>
-
-</div>
-
-<br/>
-
-## 🏆 Achievements & Certifications
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Hackathons
-- 🏆 **Winner** × 1
-- 🥈 **Runner-up** × 2
-- 🌍 **Smart India Hackathon** — Internal Round participant
-
-</td>
-<td width="50%" valign="top">
-
-### Certifications
-- 📊 Data Analytics Essentials — *Cisco Networking Academy*
-- 🧠 Introduction to Modern AI — *Cisco Networking Academy*
-- ☁️ Introducing Generative AI with AWS — *Udacity*
-- 🔬 AWS Educate Machine Learning Foundations — *AWS*
-- 🔧 Introduction to Git and GitHub — *Microsoft*
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 📊 GitHub Analytics
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -206,30 +166,21 @@ A real-time platform delivering **early alerts for earthquakes, tsunamis and oth
 
 <br/>
 
-## 🎯 What I'm Looking For
-
-> **Software Engineering roles and internships** where I can build AI-powered, user-facing products, learn from strong engineers, and take real ownership of what ships.
-
-| 💼 Full-Time Roles | 🧑‍💻 Internships | 🤝 Collaborations | 🌐 Open Source |
-|:--:|:--:|:--:|:--:|
-| Software / Full-Stack / AI | Summer & long-term | Hackathons & side projects | Meaningful contributions |
-
-<br/>
-
-## 📬 Let's Connect
+## 🔗 Connect With Me
 
 <div align="center">
 
-Have an idea, a role, or a project worth building together? My inbox is open.
-
-<a href="https://www.linkedin.com/in/aiverseofshalab/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=7dd3fc&color=7dd3fc" alt="LinkedIn"/></a>
-<a href="https://x.com/aiverseofshalab"><img src="https://img.shields.io/badge/X%20(Twitter)-0f172a?style=for-the-badge&logo=x&logoColor=7dd3fc&color=7dd3fc" alt="Twitter/X"/></a>
-<a href="mailto:aiverseofshalab@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=7dd3fc&color=7dd3fc" alt="Email"/></a>
-
-<br/><br/>
-
-<sub>⭐ If you like what you see, consider starring a repo — it keeps me building.</sub>
+<a href="https://www.linkedin.com/in/aiverseofshalab/">
+  <img src="https://img.shields.io/badge/LinkedIn-7dd3fc?style=for-the-badge&logo=linkedin&logoColor=0f172a" alt="LinkedIn"/>
+</a>
+<a href="https://x.com/aiverseofshalab">
+  <img src="https://img.shields.io/badge/X%20(Twitter)-7dd3fc?style=for-the-badge&logo=x&logoColor=0f172a" alt="Twitter/X"/>
+</a>
+<a href="mailto:aiverseofshalab@gmail.com">
+  <img src="https://img.shields.io/badge/Email-7dd3fc?style=for-the-badge&logo=gmail&logoColor=0f172a" alt="Email"/>
+</a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:38bdf8,50:0f172a,100:020617&height=150&section=footer&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dd3fc,100:0f172a&height=150&section=footer&animation=twinkling" width="100%"/>
+
